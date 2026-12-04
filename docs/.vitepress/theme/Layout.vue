@@ -13,12 +13,12 @@ let mobileLayout
 const links = [
   { label: 'Главная', href: '/', page: 'index.md' },
   { label: 'О проекте', href: '/#project' },
-  { label: 'Технологии', href: '/technologies.html', page: 'technologies.md' },
+  { label: 'Технологии', href: '/technologies', page: 'technologies.md' },
 ]
 const technologies = [
-  { label: 'Modbus', href: '/technologies.html#modbus' },
-  { label: 'MQTT', href: '/technologies.html#mqtt' },
-  { label: 'Zigbee', href: '/zigbee.html', page: 'zigbee.md' },
+  { label: 'Modbus', href: '/technologies#modbus' },
+  { label: 'MQTT', href: '/technologies#mqtt' },
+  { label: 'Zigbee', href: '/zigbee', page: 'zigbee.md' },
 ]
 const outline = computed(() => frontmatter.value.outline ?? page.value.headers ?? [])
 
