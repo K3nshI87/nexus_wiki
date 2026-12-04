@@ -46,9 +46,12 @@
   .zig-diagram li+li::before{content:"↓" / "";top:-20px;left:auto;width:auto}
 }
 
+.repo-link{display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-left:auto;color:var(--ink);font-size:.875rem;font-weight:600}
+.repo-link img{display:block;flex:none}
 .nav-toggle{display:none}
 @media(max-width:700px){
-  .nav-ready .header-label{display:none}
+  .repo-link{justify-content:center;min-width:44px}
+  .repo-link span{display:none}
   .nav-ready .nav-toggle{
     display:grid;place-items:center;width:44px;height:44px;padding:0;
     border:0;border-radius:8px;background:transparent;color:var(--ink);cursor:pointer

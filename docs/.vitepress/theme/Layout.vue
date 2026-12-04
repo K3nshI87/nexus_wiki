@@ -61,7 +61,11 @@ onUnmounted(() => {
         <a class="brand" :href="withBase('/')">
           <img class="mark" :src="withBase('/nexus.svg')" alt="" width="34" height="34">NEXUS
         </a>
-        <span class="meta header-label">База знаний</span>
+        <a class="repo-link" href="https://github.com/K3nshI87/nexus_wiki"
+          aria-label="Репозиторий K3nshI87/nexus_wiki на GitHub">
+          <img :src="withBase('/github.svg')" alt="" width="20" height="20">
+          <span>K3nshI87/nexus_wiki</span>
+        </a>
         <button ref="menuButton" class="nav-toggle" type="button" aria-label="Меню"
           aria-controls="wiki-nav" :aria-expanded="menuOpen" @click="menuOpen = !menuOpen">
           <span class="nav-toggle-icon" aria-hidden="true"></span>
